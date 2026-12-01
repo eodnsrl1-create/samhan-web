@@ -1,10 +1,10 @@
 {
  "base": 4,
- "patch": 6,
- "pck": "patch_4_6.pck",
- "sha256": "ea9fe780593fbbb6384d0253a7f150363139f4597a72a13b540985d7d9522b9b",
- "size": 6796656,
- "notes": "v2.9.6 UI 글자 다이어트 1차(기술·브리핑·조작법)",
- "date": "2026-12-01 17:04",
- "sig": "G+t3lcL0gXluBkX2gGo+Tm2B7rxH+hbTJVVLcQ3PNVR/wK+CdhODuTJXaihQJukKnGqoZyaYyckMSDxmks0gd8eU5zkZn6qsPif3WAUS2BGDpYubzvns3jTSHFRJhIeezEWNDAQBYHJs3b73dRryPy2qTS+Kn8EoY1qeOAQGd7msdstbincrCzrkgzrpHe92NuRHUUPPkV8vlE3VUgttsV5KbvysmhE3otx135NXF+Ym9JYkYZY2Y1Tr4ZF2UHUey5KAiMwQiOPjKomIYQGkgkueqCEeZ/BvzLeMsvnyt4QzKOLbaxVsa79xyW5M7qr+Aykishzd9IIAXaAz4nSb2g=="
+ "patch": 7,
+ "pck": "patch_4_7.pck",
+ "sha256": "09c295f17a43163ec60dbb0adba9f2fd83dbda1668ceb7754cfb51f38d1c526b",
+ "size": 6799712,
+ "notes": "v2.9.7 UI 통합 1차(상단 칩·모달 딤·버튼 눌림)",
+ "date": "2026-12-01 17:27",
+ "sig": "k94ICqGlb6ax+qskLL2ZRa2448bvluDoxzVjnM8jeqtzjYlfEWE3uELc39bxyDoUN0f1Ie+ESiyoV5kPEGZQX1OJOMQsKRfcTk9rfu4amroBd4CEaCqiEK8lt8uF5ogVi+erP24qBkLuSwyszmBi9bvzIGP2WUaoruPvQuNJom/VWU5GeFv04Vv8YbRPLe5nSAaQ3SXRB7CJBwLwzpdiD+RdwQrzJ881NwTsScWR6Bb581812KgvHD74IEt7GJAlLRN3R8VR/9mKn4oo7IrfoqZxn/QpwS8x6Xw3t8f+NQcUeUnIWRQ0tihvbt0OXd0a7MV29NTdMCVMV77fO0HWVg=="
 }
