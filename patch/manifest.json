@@ -1,10 +1,10 @@
 {
  "base": 4,
- "patch": 0,
- "pck": "",
- "sha256": "",
- "size": 0,
- "notes": "v2.9.0 첫 로딩 경량화 기본판",
- "date": "2026-11-25 09:10",
- "sig": "5oJY67QSjJY+1UjOsolIduOeRouiKCfDyaMZ/IpqX2PBhV3muL9UxkOYaOQExvDu1JN5+JoljTIKawe8ocFrmgi5dHb2B5ZtK5jcpm4MzwgiHE+gjAQrGToUCGkRrvqtwjboWlUNYQQF7xWG3P8l9D17onETCc2WfE3tNV1TIfnhYnTvQLJ5vqGd9vMXgNPfBdET82kNdNKutlAPxTvQ2vasglKaBSfI5aouMrWHN8krQPIuXZkafQuf28SPS1PvKmaa4v5P91a3/n4eq3l+hE0k254rylOqjDSq4YwCW2al3mqfEHsl7vEsCsFsF16t4zezkREM56GAF86eHVWgYA=="
+ "patch": 1,
+ "pck": "patch_4_1.pck",
+ "sha256": "bb6e9e8535df464bf2a5f82a76c683ef008a737cc39830bdb524ffb5e017bb55",
+ "size": 53560,
+ "notes": "v2.9.1 TA001 밸런스 정리",
+ "date": "2026-12-01 13:56",
+ "sig": "ltg7+DqC6DsQnEhDpM19SLw1KYz4ilE/OMQxYqYIepfdhud6BwGd/FX+HmK24iJ2GQ0+TZZ8B+idGfH6V7zdCA2VsOT3no2dNwAgNQQreFIMxLuCfTBti5Ojqk9+3fxbousV8cKvsc/AMDJRYHo0B3HK9ZMAYKaEWaNRe2im5jNdVCF5DtYvA65M8vyqdCywt/ksDv0kYHoKAbJyHkrXnsEtAiL/jKjqAull8QASBjHm6ao6Z6/n7OVpPNV0wUzqazh4jo84NaIOTKnduLABd08bo/8qtHVw6o1nXnkrtmQGwqGo6ScJT3BI4F6Rhgn5IfRxovnUXprSb4o4RZM7ag=="
 }
