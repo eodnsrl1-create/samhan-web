@@ -1,10 +1,10 @@
 {
  "base": 4,
- "patch": 10,
- "pck": "patch_4_10.pck",
- "sha256": "896efe592fdf73a0b29a1922622ecd20da0f32f6f3914cc9a3741fb754ad7e62",
- "size": 6801200,
- "notes": "v2.9.10 외교 창 글자 다이어트",
- "date": "2026-12-01 21:48",
- "sig": "pedr9uePGqrXgmVLQ6jiKdhRs4BzgrJYwSVv3FMMIXmVWnma3St+N1h7vizG1E5pvAjTw5C5yWY4GXECV/DDDwKJzR8Bk0F7dSFfgsAYYj0pEZgF8+jL6NWqYzeBbei9P3oopcotMLL3/lLBA/rU6OrNzp6EE9Jp6b/5ZiQpBF4Q0E8XoBzar7nRseemuv3pw/diUfsx4MAW7rVWgh3nc6c4begKvVQ89mG6lVkQAHS3K28MBsuvhb7H+i85gF/zozRwh4RAYtc9WX81qgM+K92XTzgDQkyGGsFp1g/uFm5Any8iEfbFJq46TjjYyENZdYsyILPL4Qu2F2yoxnrJeg=="
+ "patch": 11,
+ "pck": "patch_4_11.pck",
+ "sha256": "5323a14e7d87d906fb9048d3429d87bfafa18c5477da37c4a8c03553b1129273",
+ "size": 6803440,
+ "notes": "v2.9.11 스타일 A 공용 키트 1차",
+ "date": "2026-12-01 22:11",
+ "sig": "y31ROOt8SVS5cBiqyo9T8HJ2TZqmjaTbJDaEcPvkl2xl+MV48Iuy1MV1UJHgPcfwbEyZ9aQY7ZPZTY7BgP/dN5sBbWXSEEEOQ+7zi3x2HRj7ccv8t1TyBGhFoaM1W+qUlQhHdoFseRxn6QDcy4Df7crHBhMja5yBTIF6vx0kKgekptNVFnKBU+pkUTYSzUjM8xPGTUMvZwmrmnVaSgg4WG3ESwMjNTgOSokMmSNjf80GsirlEoXS01ugALl5D4YT/ZtbpkVpRlNEA4iKKRjlZ7SU96hluZnCsuVE8lUszSIjQ+Nj1dG8shE9yJvN1pXf7XdpHm2ZUndZjyfZLYU6ow=="
 }
