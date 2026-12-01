@@ -1,10 +1,10 @@
 {
  "base": 4,
- "patch": 3,
- "pck": "patch_4_3.pck",
- "sha256": "034f257dd3b6e73057052ea65ecb0a136f84454e009ae77c01d01ad11383fe06",
- "size": 228936,
- "notes": "v2.9.3 수치 툴팁 1차",
- "date": "2026-12-01 15:52",
- "sig": "BgmAyEsOSMRqgM5XDsdQUPPQei7pHiAhGZbjU6LK2oARrPQy5CpW4kFG9h9hoFtsarf0UTwqegqh8z9OMreqeTnXprkXTAp0n3SxkfqU3GoKfyubSN5ciNk39MyFaFLQLd0u9lz6YN2xBzd1+kD0tIPl2Y8hD7Konu23oDAYPyw9fujUJU6V6fRqmNNSNu9U91Q7bw6o3Fx2C3LikF4cWg0NSiCNBndotHzSmoYvjC5CmTyT8LFYxZT6rP3XiyiasKEb6nCUWOc6G2xTPaiMfZuMO2ceTlToKST1WS+ePms6g38IuRz7xFU5O/3tIo87rqWR4YFAPc43wbiysCqVQg=="
+ "patch": 4,
+ "pck": "patch_4_4.pck",
+ "sha256": "b4a716efdbc2f4a168a93aee8baf705df07f265bb4ea3e278c227b5a7ba1dadf",
+ "size": 231380,
+ "notes": "v2.9.4 조작법 잘림 수정",
+ "date": "2026-12-01 16:30",
+ "sig": "Q57kKyCW1XlD6UNUQvSVFi9MDR8FC/2iE3PL/lUmucljn5VnQErKo/1shnrYOqioUe4QP+4/vcK7qUyrxaSCneW9qTAltMZS93Nmki0EmuwATHQ7aeRPpN88qLXuB1mvG5L1LqERghrhZqJPTXlHLSs9BX2CUi87LR9M5g04ZUgu7EkG/N10Bzm15ZNdnn1Peh9T1UDh12F1e7+h2SS4VGtaZIetDxAtUQFqzjEK+923UDwoowN0DR14RqE5VQPHm8eFZBODdA+JkEeemPsbuMHfH/xy5Dnd7/Rnpk5ggkBzoStaa2UzUG+kS/bdG7/1njZqfbQlKtrTXGPaT2+H3w=="
 }
