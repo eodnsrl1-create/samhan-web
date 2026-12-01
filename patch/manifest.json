@@ -1,10 +1,10 @@
 {
  "base": 4,
- "patch": 4,
- "pck": "patch_4_4.pck",
- "sha256": "b4a716efdbc2f4a168a93aee8baf705df07f265bb4ea3e278c227b5a7ba1dadf",
- "size": 231380,
- "notes": "v2.9.4 조작법 잘림 수정",
- "date": "2026-12-01 16:30",
- "sig": "Q57kKyCW1XlD6UNUQvSVFi9MDR8FC/2iE3PL/lUmucljn5VnQErKo/1shnrYOqioUe4QP+4/vcK7qUyrxaSCneW9qTAltMZS93Nmki0EmuwATHQ7aeRPpN88qLXuB1mvG5L1LqERghrhZqJPTXlHLSs9BX2CUi87LR9M5g04ZUgu7EkG/N10Bzm15ZNdnn1Peh9T1UDh12F1e7+h2SS4VGtaZIetDxAtUQFqzjEK+923UDwoowN0DR14RqE5VQPHm8eFZBODdA+JkEeemPsbuMHfH/xy5Dnd7/Rnpk5ggkBzoStaa2UzUG+kS/bdG7/1njZqfbQlKtrTXGPaT2+H3w=="
+ "patch": 5,
+ "pck": "patch_4_5.pck",
+ "sha256": "6bc6494720c55baa757fe8b2bdf8cc30af8c360e11fb5aa58d4be0bf9d427ce1",
+ "size": 6795616,
+ "notes": "v2.9.5 첫 3턴 따라 하기(상태 기반 안내)",
+ "date": "2026-12-01 16:48",
+ "sig": "wdxtGkUzLvU4p8ixOF8NeCiqmbvMCjYynRxFEDg3Ul+bs2e/V03u1kGcbdgPAcypI4u9/buJ3+psywUgdYnX2qGs9vUmIXTdUBzc4s3dX+0Ek4gMxc/oEXL+fYKIIFYTvNjziDvHouOzTIKCmr8gLFujR0lPkO4AiBs3K5lxN0JZF9lEvSj2emLjGl6SRjmT8G9Rc0kuT2TxOXV9ftzrp+FQlMetsuI3o4DaOK1nqa9CLwVUAOTTqK9f7bimfXwYW4LAz/8BjsFX89zMrjNO/YdtiitHeX1+/G+QVu7N4GLaI35DcKq0BtTPzGT3Fk5sPuL9etg0FJJvpLuBrQ8uaQ=="
 }
