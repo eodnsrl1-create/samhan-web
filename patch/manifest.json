@@ -1,10 +1,10 @@
 {
  "base": 4,
- "patch": 5,
- "pck": "patch_4_5.pck",
- "sha256": "6bc6494720c55baa757fe8b2bdf8cc30af8c360e11fb5aa58d4be0bf9d427ce1",
- "size": 6795616,
- "notes": "v2.9.5 첫 3턴 따라 하기(상태 기반 안내)",
- "date": "2026-12-01 16:48",
- "sig": "wdxtGkUzLvU4p8ixOF8NeCiqmbvMCjYynRxFEDg3Ul+bs2e/V03u1kGcbdgPAcypI4u9/buJ3+psywUgdYnX2qGs9vUmIXTdUBzc4s3dX+0Ek4gMxc/oEXL+fYKIIFYTvNjziDvHouOzTIKCmr8gLFujR0lPkO4AiBs3K5lxN0JZF9lEvSj2emLjGl6SRjmT8G9Rc0kuT2TxOXV9ftzrp+FQlMetsuI3o4DaOK1nqa9CLwVUAOTTqK9f7bimfXwYW4LAz/8BjsFX89zMrjNO/YdtiitHeX1+/G+QVu7N4GLaI35DcKq0BtTPzGT3Fk5sPuL9etg0FJJvpLuBrQ8uaQ=="
+ "patch": 6,
+ "pck": "patch_4_6.pck",
+ "sha256": "ea9fe780593fbbb6384d0253a7f150363139f4597a72a13b540985d7d9522b9b",
+ "size": 6796656,
+ "notes": "v2.9.6 UI 글자 다이어트 1차(기술·브리핑·조작법)",
+ "date": "2026-12-01 17:04",
+ "sig": "G+t3lcL0gXluBkX2gGo+Tm2B7rxH+hbTJVVLcQ3PNVR/wK+CdhODuTJXaihQJukKnGqoZyaYyckMSDxmks0gd8eU5zkZn6qsPif3WAUS2BGDpYubzvns3jTSHFRJhIeezEWNDAQBYHJs3b73dRryPy2qTS+Kn8EoY1qeOAQGd7msdstbincrCzrkgzrpHe92NuRHUUPPkV8vlE3VUgttsV5KbvysmhE3otx135NXF+Ym9JYkYZY2Y1Tr4ZF2UHUey5KAiMwQiOPjKomIYQGkgkueqCEeZ/BvzLeMsvnyt4QzKOLbaxVsa79xyW5M7qr+Aykishzd9IIAXaAz4nSb2g=="
 }
