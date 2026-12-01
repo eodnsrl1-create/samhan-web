@@ -1,10 +1,10 @@
 {
  "base": 4,
- "patch": 11,
- "pck": "patch_4_11.pck",
- "sha256": "5323a14e7d87d906fb9048d3429d87bfafa18c5477da37c4a8c03553b1129273",
- "size": 6803440,
- "notes": "v2.9.11 스타일 A 공용 키트 1차",
- "date": "2026-12-01 22:11",
- "sig": "y31ROOt8SVS5cBiqyo9T8HJ2TZqmjaTbJDaEcPvkl2xl+MV48Iuy1MV1UJHgPcfwbEyZ9aQY7ZPZTY7BgP/dN5sBbWXSEEEOQ+7zi3x2HRj7ccv8t1TyBGhFoaM1W+qUlQhHdoFseRxn6QDcy4Df7crHBhMja5yBTIF6vx0kKgekptNVFnKBU+pkUTYSzUjM8xPGTUMvZwmrmnVaSgg4WG3ESwMjNTgOSokMmSNjf80GsirlEoXS01ugALl5D4YT/ZtbpkVpRlNEA4iKKRjlZ7SU96hluZnCsuVE8lUszSIjQ+Nj1dG8shE9yJvN1pXf7XdpHm2ZUndZjyfZLYU6ow=="
+ "patch": 12,
+ "pck": "patch_4_12.pck",
+ "sha256": "1ac1be3b81a79a823ae6f08aa571988d16c25c8f1496bec525c1539bbc6e87f8",
+ "size": 6832308,
+ "notes": "v2.9.12 툴팁 2차(성·전투 예측·외교)",
+ "date": "2026-12-02 05:49",
+ "sig": "evUd61gFpQdCo6sYGkgOruDslE5vnmhcO0DRjBT2XyprRhjH56Y+p88kr11nYVmxf2SJCR6UU6WxkKezlzlZRqns3cqdSyp/Rs2K1vDKV7TvD8Vq1r4Ce8RZmnbKZSqr3Frsa1r8AmQYrAe6aX9B2kZjx035pt2GbLWzrDJbinlndqRIbFmSDboriD/IsMP6Yqt0M+9Oh6qpR1YO2Rig0BSCae1Ko1U0dWaZPDUKCrSh3IZaa2DdBSnqkSf1Lc1GvXQIib8mg3DL7ALNRHQmhT9tfkhCywafr0EShIUN9vu2ScpQRo2fqnM3qX3wiNgtfknpro1//VUY7iljB5olEQ=="
 }
