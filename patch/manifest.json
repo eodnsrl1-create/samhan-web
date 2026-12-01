@@ -2,9 +2,9 @@
  "base": 4,
  "patch": 13,
  "pck": "patch_4_13.pck",
- "sha256": "af7ef3573daccb94f868494dd48075a67fc5a7a58b2dd9a6a2195b580769cf0e",
- "size": 18071332,
+ "sha256": "dae79c225241414031c023d8db18914a8b642394617194c8ead3e3951068d6f0",
+ "size": 274816,
  "notes": "v2.9.13 UI/UX 1차(오조작 차단·확인 창)",
  "date": "2026-12-02 07:41",
- "sig": "IAvsEjb3rCLYFMx4hvqbUXrIzRhhXzn3OCo/ySJCQr3g8ln5YTvHlBxSWn7mECmVijRRd/MRxPqaU7EmXxgPnvbgPrwKbvXiTsxtR/RD5UQmvkD/N80e6O44XlY6GEtuMbqOlGtTvNGmiUA/R4znF0V+fhqsTvmOysQ0Cav5kQNHaPXKUlOrIQ+KEWxK3OOt4jsroPT5dZznGStaaCeAIISKNV2tUwc+J/w/B6MI2eadB8d4lw5BEIb9MDx0f/GxBsxpMf6emxouyWyEX20jNikkROjpAkDJ8jLjzzfBxyo4aOLmErRCpNjBkprm9UfuphF5QIk8jzu3SrkYVreAng=="
+ "sig": "OBIfY4Bp0FnGcBglbmhEfO/kTTC2mm/WkmcVrwnP41Y7rZALbXkcyTX8d4huaIpRYeBNEFNFQpBRD2HRNXFWVISSdsBZ5e91Mp+MoeU5eCuBu+9nrYZxJaklE9znXP+p5FwxjPDbvBb3cpdB8Jzv3VyNi9wD2mRnuLMsFYFThJ70FcqYbrfNQKQ2Areey6ekdesytcpz7/QXrZi1g4jovgvllm27Fv0yA6zC5ZSuNLbYjwR5JrXfjx3K40ptNVBOk1PmZQ+FcGHtTJ7+J+KKL9fkCN4mRiy1FLiFC+l1nZAfLVhavzujBmqFxU63NlPSaW2NBN04+FGmg5XMDdU6vA=="
 }
