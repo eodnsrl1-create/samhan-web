@@ -1,10 +1,10 @@
 {
  "base": 4,
- "patch": 7,
- "pck": "patch_4_7.pck",
- "sha256": "09c295f17a43163ec60dbb0adba9f2fd83dbda1668ceb7754cfb51f38d1c526b",
- "size": 6799712,
- "notes": "v2.9.7 UI 통합 1차(상단 칩·모달 딤·버튼 눌림)",
- "date": "2026-12-01 17:27",
- "sig": "k94ICqGlb6ax+qskLL2ZRa2448bvluDoxzVjnM8jeqtzjYlfEWE3uELc39bxyDoUN0f1Ie+ESiyoV5kPEGZQX1OJOMQsKRfcTk9rfu4amroBd4CEaCqiEK8lt8uF5ogVi+erP24qBkLuSwyszmBi9bvzIGP2WUaoruPvQuNJom/VWU5GeFv04Vv8YbRPLe5nSAaQ3SXRB7CJBwLwzpdiD+RdwQrzJ881NwTsScWR6Bb581812KgvHD74IEt7GJAlLRN3R8VR/9mKn4oo7IrfoqZxn/QpwS8x6Xw3t8f+NQcUeUnIWRQ0tihvbt0OXd0a7MV29NTdMCVMV77fO0HWVg=="
+ "patch": 8,
+ "pck": "patch_4_8.pck",
+ "sha256": "52693e03f82b60a4050e600535208d72a2035fe59d14c3124197b17b92546d81",
+ "size": 6800560,
+ "notes": "v2.9.8 정보창·나라 선택 글자 다이어트",
+ "date": "2026-12-01 17:53",
+ "sig": "PhmmpxkL8jsga9IIyHCsAJ1CqQSVdiAEWiJqHkzyUpYHeeUJX+Bb3dJBuLu62JKYrULT1oCVUlorao8IAPctiTvogz2vIE+lQi1R/+jcitCvHmNRrlfXhyFJoF7+c0qxw4/Qtnzf7FQ6Rbqu2J4cVjYPaVcBzDIoy3OeqjbHb43unnOunxjmWvvzOWoV3QWwGHzXdWjcF41o9Bvw4aa1HgFJJ+tKcPGUsr2lDtzxpstfwNqh35Yw8B2wJwoRV22lJCZmwp/CvK0I0oB5kVCgHMxon+2g/66D04QMo1uvsF8Vra3Rs6VBK6gWz+h8P62szEEiUzITfNUpOA9xyuKbHA=="
 }
