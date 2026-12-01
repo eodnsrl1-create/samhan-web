@@ -1,10 +1,10 @@
 {
  "base": 4,
- "patch": 9,
- "pck": "patch_4_9.pck",
- "sha256": "37e68f7207d90e3f426930ed86c1ea9517a85598eb6f60a3e40acc557dc3dc09",
- "size": 6800880,
- "notes": "v2.9.9 장수 창 접기·유닛 문구 압축",
- "date": "2026-12-01 21:08",
- "sig": "OgKunwNZEHq0vX8MNI7fjN2D5bsA2wE2ivrcEwfQlziqucfzgpqloMWc7NnlBoL/p3SIh3APDH0SaAh/iNvwnUeitPhNlouWZL+OuIBlgy9G+/fr3OoQcVMdOQN4v1C/Pno12+5O1we9anGCm7DgndkhPj6OoQp12DCyCJmGgDQz0Mkl1SzPWbmLLZnZYu8R0FQoexyIcy/e9RDWoUSM0kpVFM4rmpl/uncPZKsw2kiV0gjq9PXogh8aNQsb5wzVyVDti7YlUac+1wCaVD9d6szVkf/xSV5ch5jZ3rtskfYWgMENSaCXQyMNUvY8LNkxJuTLYFXjHLkUiaxWsH+76A=="
+ "patch": 10,
+ "pck": "patch_4_10.pck",
+ "sha256": "896efe592fdf73a0b29a1922622ecd20da0f32f6f3914cc9a3741fb754ad7e62",
+ "size": 6801200,
+ "notes": "v2.9.10 외교 창 글자 다이어트",
+ "date": "2026-12-01 21:48",
+ "sig": "pedr9uePGqrXgmVLQ6jiKdhRs4BzgrJYwSVv3FMMIXmVWnma3St+N1h7vizG1E5pvAjTw5C5yWY4GXECV/DDDwKJzR8Bk0F7dSFfgsAYYj0pEZgF8+jL6NWqYzeBbei9P3oopcotMLL3/lLBA/rU6OrNzp6EE9Jp6b/5ZiQpBF4Q0E8XoBzar7nRseemuv3pw/diUfsx4MAW7rVWgh3nc6c4begKvVQ89mG6lVkQAHS3K28MBsuvhb7H+i85gF/zozRwh4RAYtc9WX81qgM+K92XTzgDQkyGGsFp1g/uFm5Any8iEfbFJq46TjjYyENZdYsyILPL4Qu2F2yoxnrJeg=="
 }
