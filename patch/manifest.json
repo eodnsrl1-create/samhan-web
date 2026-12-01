@@ -1,10 +1,10 @@
 {
  "base": 4,
- "patch": 8,
- "pck": "patch_4_8.pck",
- "sha256": "52693e03f82b60a4050e600535208d72a2035fe59d14c3124197b17b92546d81",
- "size": 6800560,
- "notes": "v2.9.8 정보창·나라 선택 글자 다이어트",
- "date": "2026-12-01 17:53",
- "sig": "PhmmpxkL8jsga9IIyHCsAJ1CqQSVdiAEWiJqHkzyUpYHeeUJX+Bb3dJBuLu62JKYrULT1oCVUlorao8IAPctiTvogz2vIE+lQi1R/+jcitCvHmNRrlfXhyFJoF7+c0qxw4/Qtnzf7FQ6Rbqu2J4cVjYPaVcBzDIoy3OeqjbHb43unnOunxjmWvvzOWoV3QWwGHzXdWjcF41o9Bvw4aa1HgFJJ+tKcPGUsr2lDtzxpstfwNqh35Yw8B2wJwoRV22lJCZmwp/CvK0I0oB5kVCgHMxon+2g/66D04QMo1uvsF8Vra3Rs6VBK6gWz+h8P62szEEiUzITfNUpOA9xyuKbHA=="
+ "patch": 9,
+ "pck": "patch_4_9.pck",
+ "sha256": "37e68f7207d90e3f426930ed86c1ea9517a85598eb6f60a3e40acc557dc3dc09",
+ "size": 6800880,
+ "notes": "v2.9.9 장수 창 접기·유닛 문구 압축",
+ "date": "2026-12-01 21:08",
+ "sig": "OgKunwNZEHq0vX8MNI7fjN2D5bsA2wE2ivrcEwfQlziqucfzgpqloMWc7NnlBoL/p3SIh3APDH0SaAh/iNvwnUeitPhNlouWZL+OuIBlgy9G+/fr3OoQcVMdOQN4v1C/Pno12+5O1we9anGCm7DgndkhPj6OoQp12DCyCJmGgDQz0Mkl1SzPWbmLLZnZYu8R0FQoexyIcy/e9RDWoUSM0kpVFM4rmpl/uncPZKsw2kiV0gjq9PXogh8aNQsb5wzVyVDti7YlUac+1wCaVD9d6szVkf/xSV5ch5jZ3rtskfYWgMENSaCXQyMNUvY8LNkxJuTLYFXjHLkUiaxWsH+76A=="
 }
