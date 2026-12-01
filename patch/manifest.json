@@ -1,10 +1,10 @@
 {
  "base": 4,
- "patch": 1,
- "pck": "patch_4_1.pck",
- "sha256": "bb6e9e8535df464bf2a5f82a76c683ef008a737cc39830bdb524ffb5e017bb55",
- "size": 53560,
- "notes": "v2.9.1 TA001 밸런스 정리",
- "date": "2026-12-01 13:56",
- "sig": "ltg7+DqC6DsQnEhDpM19SLw1KYz4ilE/OMQxYqYIepfdhud6BwGd/FX+HmK24iJ2GQ0+TZZ8B+idGfH6V7zdCA2VsOT3no2dNwAgNQQreFIMxLuCfTBti5Ojqk9+3fxbousV8cKvsc/AMDJRYHo0B3HK9ZMAYKaEWaNRe2im5jNdVCF5DtYvA65M8vyqdCywt/ksDv0kYHoKAbJyHkrXnsEtAiL/jKjqAull8QASBjHm6ao6Z6/n7OVpPNV0wUzqazh4jo84NaIOTKnduLABd08bo/8qtHVw6o1nXnkrtmQGwqGo6ScJT3BI4F6Rhgn5IfRxovnUXprSb4o4RZM7ag=="
+ "patch": 2,
+ "pck": "patch_4_2.pck",
+ "sha256": "8f78d2821c50a1455005d9d9147639c9a9eaebaddf7ec09ae61e9112fb314042",
+ "size": 192136,
+ "notes": "v2.9.2 main.gd 분리",
+ "date": "2026-12-01 14:52",
+ "sig": "ViMCnJxcDy3lAycwJcbdoha8vWP8vIr13217yVlTwi+b8xw8E5ZWIsrtf2T0xtULaFwIPfkwV4dau2zQDr7S5wu0zja0RVP7u+oyh40o4BkEq4cWTupcZDAUCHD4XjBwpuwnasUHUtwEjpFQlP6QlvmpIj2lLbQyJslmX33msdp6gcSXmRo++vkqCG+TONKXJ4j2Mzs/lrIEvnZDKOOuWAym2Pwmp92NZj2IerMHjrYqurlQeORIkFZO3NTddtI7pgYTaQcHrvc+R7DLlpMbWg0UVDffM9UfliHRPt5yRbyTxuZlDSxmuXLfEha9K1j/VKBN25qiJZLRNs5pl7LP4Q=="
 }
