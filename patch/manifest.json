@@ -1,10 +1,10 @@
 {
  "base": 4,
- "patch": 15,
- "pck": "patch_4_15.pck",
- "sha256": "67b10008c50b510efb97db07752d336d911552a328a7528f486160bdb026bdef",
- "size": 290900,
- "notes": "v2.9.15 자동 추천 이동",
- "date": "2026-12-02 09:52",
- "sig": "I1VlE2X71mBvA8XiItRWZW5emF+ygYCHn8IEwrOPC3Hq1j+2/Ai06/+j0t+wnrbOLPR8gO7m++LJlKVdwNRZaJLG5b8gm7AzXNdK3Bw+5Pq83j7EQU6sB+7p1TaV3I8AmDYDeCdXicOBRBTyx7t6fyOD6ni9cpwPL2EjtkfyAdhoSipigPPlp15Rub16QkUGynhzBncRktkmn9Z7NM1xxlkWwVfmkOpEfrtDsqXAQo/40Unj75A5MSasOayCWbFzZSCIZhmEa64CVDK4YdCga9NQUG8OQOAlGbrq7SpcclXukN3fjF+K1bPhw+gf8F+GvLV7wVDw2cYi5iBgV+PqOg=="
+ "patch": 16,
+ "pck": "patch_4_16.pck",
+ "sha256": "d64e96c35cf7aa91545fb87c951fb6617e7cf33d6ef51c285404ba708104663e",
+ "size": 297512,
+ "notes": "v2.9.16 이용기록·웹저장안내",
+ "date": "2026-12-02 10:42",
+ "sig": "6LsItl/EkxaXLRZlVFsmg/NSeNfPwO7no4J+nGclEmgSXyQATUxWYaH54sn3Dlw3tK2JAPS3BuNfLMUMGMVLjvA4MbwDHPQtnbc4DYB0CheAm7HHcKsxLKKxbcIVgJMl1b4MlsmqmRW7po6pVxC4dDcHfnSyNIEtBama9bwaRHLxj+RQvSqhuOr2gsc6MUAjy98HMuHS7lFwHYFdu7ldi0E/9Ur//kD2zrH2TX61psCHdEQCnXilLr7oH3BY4rZOb3WTOIunocmYTJBhF0hRE3aPefdpBwElEXxYtqi2vI5u2J6DU065kqC/d24KWxQj93nPLmOsIZm2x+YI8JSV2A=="
 }
